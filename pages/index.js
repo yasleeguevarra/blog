@@ -9,7 +9,11 @@ export default function Home() {
         <title>{siteTitle}</title>
       </Head>
       <section className={utilStyles.headingMd}>
-        <p>My name is Yaslee GJ M. Guevarra, and I love to stay active with sports, relax by sleeping, and challenge myself by trying new things (even if I have a little doubt at first!). My go-to music is OPM, especially songs by Apo Hiking Society because their music is so easy to listen to. For food, you can't go wrong with sinigang, hot dogs, or anything that has cheese in it.</p>
+        <p>My name is Yaslee GJ M. Guevarra, and I am 20 years old. I live in Mexico, Pampanga, and am a third-year student at the University of the Assumption taking up a Bachelor's Degree in Information Technology.
+
+          My go-to music is OPM, especially songs by Apo Hiking Society because their music gives me peace of mind. My favorite foods are sinigang, sisig, lechon kawali, anything with cheese, and anything cooked by a Kapampangan.
+
+          In five years, I see myself as a successful IT Business Analyst with a good career and a healthy family. In five years, I want my life to be settled, especially financially, so that I can give back for the sacrifices my parents made.</p>
         <p>
           (This is a sample website - you’ll be building a site like this on{' '}
           <a href="https://nextjs.org/learn">our Next.js tutorial</a>.)
