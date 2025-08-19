@@ -9,9 +9,9 @@ export default function Home() {
         <title>{siteTitle}</title>
       </Head>
       <section className={utilStyles.headingMd}>
-        <p>My name is Yaslee GJ M. Guevarra, and I am 20 years old. I live in Mexico, Pampanga, and am a third-year student at the University of the Assumption taking up a Bachelor's Degree in Information Technology.
+        <p>My name is Yaslee GJ M. Guevarra, and I am 20 years old. I live in Mexico, Pampanga, and a third-year student at the University of the Assumption taking up a Bachelor's Degree in Information Technology.
 
-          My go-to music is OPM, especially songs by Apo Hiking Society because their music gives me peace of mind. My favorite foods are sinigang, sisig, lechon kawali, anything with cheese, and anything cooked by a Kapampangan.
+          My favorite music is OPM, especially songs by Apo Hiking Society because their music gives me peace of mind. My favorite foods are sinigang, sisig, lechon kawali, any food with cheese, and anything cooked by a Kapampangan.
 
           In five years, I see myself as a successful IT Business Analyst with a good career and a healthy family. In five years, I want my life to be settled, especially financially, so that I can give back for the sacrifices my parents made.</p>
         <p>
